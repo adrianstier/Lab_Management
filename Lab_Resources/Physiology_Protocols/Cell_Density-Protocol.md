@@ -1,9 +1,9 @@
 ---
 layout: post
-title: XXXXXXXXX
+title: Symbiont Cell Density Protocol
 date: '2020-01-01'
 categories: Protocols
-tags: XXXX, coral, physiology
+tags: cell density, coral, physiology, symbiont
 projects: E5, Putnam Lab
 ---
 

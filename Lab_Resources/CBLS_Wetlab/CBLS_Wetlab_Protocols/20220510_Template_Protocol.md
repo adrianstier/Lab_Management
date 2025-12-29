@@ -1,36 +1,36 @@
 ---
 layout: post
-title: XXXXXXXXX
+title: Protocol Template
 date: '2022-05-10'
 categories: Protocols
-tags: XXXX, coral, tank
+tags: template, coral, tank
 projects: CBLS, Putnam Lab
 ---
 
-# Standard protocol for XXXXXX 
+# Protocol Template
 
-Original: 220200101   
-Last Revised: 20200101  
+**Instructions:** Copy this template to create a new protocol. Replace all placeholder text in [brackets] with your content.
 
-Contents  
-- [**Materials**](#Materials)    
-- [**Protocol**](#Protocol)  
-- [**References**](#References)  
- 
+Original: [YYYYMMDD - date protocol was first created]
+Last Revised: [YYYYMMDD - date of last revision]
+
+Contents
+- [**Materials**](#Materials)
+- [**Protocol**](#Protocol)
+- [**References**](#References)
+
 1. <a name="Materials"></a> **Materials**
-    - 	XXXX
-    - 	XXXX
-    - 	XXXX
-    - 	XXXX
+    - 	[List all materials needed]
+    - 	[Include part numbers/catalog numbers where applicable]
+    - 	[Note any safety equipment required]
 
 2. <a name="Protocol"></a> **Protocol**
 
+    [Add step-by-step instructions here]
 
+3. <a name="References"></a> **References**
 
-4. <a name="References"></a> **References**
-
-    1.  Schoepf et al., 2013. Coral Energy Reserves and Calcification in a High-CO2 World at Two Temperatures. PLoS ONE 8:
-    	e75049
+    [Add relevant citations here]
 
 
 
